@@ -1,0 +1,37 @@
+{
+  "name": "techstore",
+  "version": "1.0.0",
+  "description": "Zamonaviy texnologiyalar do'koni - Modern e-commerce landing page for technology products",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx serve .",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build process needed for static site'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "e-commerce",
+    "landing-page",
+    "technology",
+    "uzbekistan",
+    "responsive",
+    "modern"
+  ],
+  "author": "TechStore Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/techstore.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/techstore/issues"
+  },
+  "homepage": "https://techstore.uz",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

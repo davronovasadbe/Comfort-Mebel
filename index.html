@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore - Zamonaviy Texnologiyalar Do'koni</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-laptop"></i>
+          <span>TechStore</span>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Bosh Sahifa</a>
+          </li>
+          <li class="nav-item">
+            <a href="#products" class="nav-link">Mahsulotlar</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">Haqida</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Aloqa</a>
+          </li>
+        </ul>
+        <div class="nav-cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </div>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">Zamonaviy Texnologiyalar</h1>
+          <p class="hero-subtitle">Eng yaxshi narxlarda sifatli mahsulotlar</p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary">Mahsulotlarni Ko'rish</button>
+            <button class="btn btn-secondary">Batafsil</button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1468495244123-6c6c332eeece?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1026&q=80"
+            alt="Tech Products"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-card">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Tez Yetkazib Berish</h3>
+            <p>24 soat ichida bepul yetkazib berish</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Kafolatlangan Sifat</h3>
+            <p>2 yillik kafolatlangan sifat</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-headset"></i>
+            <h3>24/7 Qo'llab-quvvatlash</h3>
+            <p>Har qanday savol uchun yordam</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-undo"></i>
+            <h3>Qaytarish Imkoniyati</h3>
+            <p>30 kun ichida bepul qaytarish</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+      <div class="container">
+        <h2 class="section-title">Mashhur Mahsulotlar</h2>
+        <div class="products-grid" id="productsGrid">
+          <!-- Products will be loaded dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>Biz Haqida</h2>
+            <p>
+              TechStore - bu O'zbekistondagi eng yirik texnologiya do'konlaridan
+              biri. Biz 2015-yildan beri mijozlarimizga eng yaxshi mahsulotlarni
+              taqdim etib kelmoqdamiz.
+            </p>
+            <p>
+              Bizning maqsadimiz - har bir mijozimizga sifatli va arzon
+              narxlarda texnologiya mahsulotlarini taqdim etish.
+            </p>
+            <div class="stats">
+              <div class="stat">
+                <h3>50,000+</h3>
+                <p>Mamnun mijozlar</p>
+              </div>
+              <div class="stat">
+                <h3>1000+</h3>
+                <p>Mahsulot turlari</p>
+              </div>
+              <div class="stat">
+                <h3>8+</h3>
+                <p>Yillik tajriba</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+              alt="About Us"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Biz bilan bog'laning</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h3>Manzil</h3>
+                <p>Toshkent shahri, Chilonzor tumani</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h3>Telefon</h3>
+                <p>+998 90 123 45 67</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h3>Email</h3>
+                <p>info@techstore.uz</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <input type="text" name="name" placeholder="Ismingiz" required />
+            <input type="email" name="email" placeholder="Email" required />
+            <input
+              type="tel"
+              name="phone"
+              placeholder="Telefon raqam"
+              required
+            />
+            <textarea
+              name="message"
+              placeholder="Xabar"
+              rows="5"
+              required
+            ></textarea>
+            <button type="submit" class="btn btn-primary">
+              <span class="btn-text">Yuborish</span>
+              <span class="btn-loading" style="display: none">
+                <i class="fas fa-spinner fa-spin"></i> Yuborilmoqda...
+              </span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>TechStore</h3>
+            <p>Zamonaviy texnologiyalar do'koni</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Mahsulotlar</h4>
+            <ul>
+              <li><a href="#">Noutbuklar</a></li>
+              <li><a href="#">Telefonlar</a></li>
+              <li><a href="#">Aksessuarlar</a></li>
+              <li><a href="#">Kompyuterlar</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Xizmatlar</h4>
+            <ul>
+              <li><a href="#">Yetkazib berish</a></li>
+              <li><a href="#">Kafolatlash</a></li>
+              <li><a href="#">Qaytarish</a></li>
+              <li><a href="#">Texnik xizmat</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Kompaniya</h4>
+            <ul>
+              <li><a href="#">Haqida</a></li>
+              <li><a href="#">Karyera</a></li>
+              <li><a href="#">Yangiliklar</a></li>
+              <li><a href="#">Aloqa</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 TechStore. Barcha huquqlar himoyalangan.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-content">
+        <div class="cart-header">
+          <h3>Savat</h3>
+          <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <!-- Cart items will be loaded here -->
+        </div>
+        <div class="cart-total">
+          <h4>Jami: <span id="cartTotal">0</span> so'm</h4>
+          <button class="btn btn-primary" id="checkoutBtn">
+            Buyurtma berish
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
