@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comfort Mebellar - Mahsulotlar</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-couch"></i>
+          <span>Comfort Mebellar</span>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Bosh Sahifa</a>
+          </li>
+          <li class="nav-item">
+            <a href="products.html" class="nav-link active">Mahsulotlar</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">Haqida</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link">Aloqa</a>
+          </li>
+        </ul>
+        <div class="nav-cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </div>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <section id="products" class="products" style="padding-top: 100px">
+      <div class="container">
+        <h2 class="section-title">Barcha Mahsulotlar</h2>
+        <div class="products-grid" id="productsGrid">
+          </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Comfort Mebellar</h3>
+            <p>Sifat va elegáns mebel do'koni</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Mahsulotlar</h4>
+            <ul>
+              <li><a href="products.html">Mehmonxona</a></li>
+              <li><a href="products.html">Yotoqxona</a></li>
+              <li><a href="products.html">Oshxona</a></li>
+              <li><a href="products.html">Ofis uchun</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Xizmatlar</h4>
+            <ul>
+              <li><a href="about.html">Yetkazib berish</a></li>
+              <li><a href="about.html">Kafolatlash</a></li>
+              <li><a href="about.html">Qaytarish</a></li>
+              <li><a href="about.html">Texnik xizmat</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Kompaniya</h4>
+            <ul>
+              <li><a href="about.html">Haqida</a></li>
+              <li><a href="contact.html">Aloqa</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Comfort Mebellar. Barcha huquqlar himoyalangan.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-content">
+        <div class="cart-header">
+          <h3>Savat</h3>
+          <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+          </div>
+        <div class="cart-total">
+          <h4>Jami: <span id="cartTotal">0</span> so'm</h4>
+          <button class="btn btn-primary" id="checkoutBtn">
+            Buyurtma berish
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="checkout-modal" id="checkoutModal">
+      <div class="checkout-content">
+        <div class="checkout-header">
+          <h3>Buyurtmani rasmiylashtirish</h3>
+          <button class="close-checkout" id="closeCheckout">&times;</button>
+        </div>
+        <form class="checkout-form" id="checkoutForm">
+          <input type="text" name="name" placeholder="Ismingiz" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <input
+            type="tel"
+            name="phone"
+            placeholder="Telefon raqam (+998YYXXXXXXX)"
+            required
+          />
+          <input type="number" name="age" placeholder="Yoshingiz" required />
+          <button type="submit" class="btn btn-primary">
+            <span class="btn-text">Buyurtmani Yuborish</span>
+            <span class="btn-loading" style="display: none">
+              <i class="fas fa-spinner fa-spin"></i> Yuborilmoqda...
+            </span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <script src="global.js"></script>
+    <script src="product-page.js"></script>
+  </body>
+</html>

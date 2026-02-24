@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comfort Mebellar - Biz haqimizda</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-couch"></i>
+          <span>Comfort Mebellar</span>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Bosh Sahifa</a>
+          </li>
+          <li class="nav-item">
+            <a href="products.html" class="nav-link">Mahsulotlar</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link active">Haqida</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link">Aloqa</a>
+          </li>
+        </ul>
+        <div class="nav-cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </div>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <section id="about" class="about" style="padding-top: 100px">
+      <div class="container">
+        <h2 class="section-title">Biz haqimizda</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              Comfort Mebellar - bu O'zbekistondagi eng yirik mebel do'konlaridan
+              biri. Biz 2015-yildan beri mijozlarimizga eng yaxshi mahsulotlarni
+              taqdim etib kelmoqdamiz.
+            </p>
+            <p>
+              Bizning maqsadimiz - har bir mijozimizga sifatli va arzon
+              narxlarda mebel mahsulotlarini taqdim etish. Ishonchli yetkazib
+              berish xizmati va doimiy qo'llab-quvvatlash orqali sizga qulaylik
+              yaratamiz.
+            </p>
+            <p>
+              Bizning jamoamiz doimiy ravishda yangi dizaynlar va g'oyalarni
+              o'rganib boradi, shuning uchun bizning mahsulotlarimiz har doim
+              zamonaviy va trendda bo'ladi.
+            </p>
+            <div class="stats">
+              <div class="stat">
+                <h3>50,000+</h3>
+                <p>Mamnun mijozlar</p>
+              </div>
+              <div class="stat">
+                <h3>1000+</h3>
+                <p>Mahsulot turlari</p>
+              </div>
+              <div class="stat">
+                <h3>8+</h3>
+                <p>Yillik tajriba</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+              alt="Biz haqimizda"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Comfort Mebellar</h3>
+            <p>Sifat va elegáns mebel do'koni</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Mahsulotlar</h4>
+            <ul>
+              <li><a href="products.html">Mehmonxona</a></li>
+              <li><a href="products.html">Yotoqxona</a></li>
+              <li><a href="products.html">Oshxona</a></li>
+              <li><a href="products.html">Ofis uchun</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Xizmatlar</h4>
+            <ul>
+              <li><a href="about.html">Yetkazib berish</a></li>
+              <li><a href="about.html">Kafolatlash</a></li>
+              <li><a href="about.html">Qaytarish</a></li>
+              <li><a href="about.html">Texnik xizmat</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Kompaniya</h4>
+            <ul>
+              <li><a href="about.html">Haqida</a></li>
+              <li><a href="contact.html">Aloqa</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Comfort Mebellar. Barcha huquqlar himoyalangan.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-content">
+        <div class="cart-header">
+          <h3>Savat</h3>
+          <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <p style="text-align: center; color: #6b7280; padding: 2rem">
+            Savat bo'sh
+          </p>
+        </div>
+        <div class="cart-total">
+          <h4>Jami: <span id="cartTotal">0</span> so'm</h4>
+          <a href="products.html" class="btn btn-primary">
+            Mahsulotlarni ko'rish
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="global.js"></script>
+  </body>
+</html>

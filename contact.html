@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comfort Mebellar - Aloqa</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-couch"></i>
+          <span>Comfort Mebellar</span>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Bosh Sahifa</a>
+          </li>
+          <li class="nav-item">
+            <a href="products.html" class="nav-link">Mahsulotlar</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">Haqida</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link active">Aloqa</a>
+          </li>
+        </ul>
+        <div class="nav-cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </div>
+        <div class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <section id="contact" class="contact" style="padding-top: 100px">
+      <div class="container">
+        <h2 class="section-title">Biz bilan bog'lanish</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Aloqa Ma'lumotlari</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Manzil: Toshkent sh., Chilonzor tumani, 1-uy</p>
+            <p><i class="fas fa-phone"></i> Telefon: +998 (90) 123-45-67</p>
+            <p><i class="fas fa-envelope"></i> Email: info@comfortmebel.uz</p>
+            <p><i class="fas fa-clock"></i> Ish vaqti: Dushanba-Juma, 9:00 - 18:00</p>
+          </div>
+          <div class="contact-form-container">
+            <h3>Savolingizni yuboring</h3>
+            <form class="checkout-form">
+              <input type="text" placeholder="Ismingiz" required />
+              <input type="email" placeholder="Emailingiz" required />
+              <textarea placeholder="Xabaringiz" rows="4" required></textarea>
+              <button type="submit" class="btn btn-primary">Yuborish</button>
+            </form>
+          </div>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2996.1154569502755!2d69.2155694760451!3d41.325081195610815!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8ba77af00b13%3A0x6b77c5771d99616d!2sInha%20University%20in%20Tashkent!5e0!3m2!1sen!2s!4v1690805625471!5m2!1sen!2s"
+            width="100%"
+            height="400"
+            style="border: 0; border-radius: 16px; margin-top: 2rem"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Comfort Mebellar</h3>
+            <p>Sifat va elegáns mebel do'koni</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Mahsulotlar</h4>
+            <ul>
+              <li><a href="products.html">Mehmonxona</a></li>
+              <li><a href="products.html">Yotoqxona</a></li>
+              <li><a href="products.html">Oshxona</a></li>
+              <li><a href="products.html">Ofis uchun</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Xizmatlar</h4>
+            <ul>
+              <li><a href="about.html">Yetkazib berish</a></li>
+              <li><a href="about.html">Kafolatlash</a></li>
+              <li><a href="about.html">Qaytarish</a></li>
+              <li><a href="about.html">Texnik xizmat</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Kompaniya</h4>
+            <ul>
+              <li><a href="about.html">Haqida</a></li>
+              <li><a href="contact.html">Aloqa</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Comfort Mebellar. Barcha huquqlar himoyalangan.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-content">
+        <div class="cart-header">
+          <h3>Savat</h3>
+          <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <p style="text-align: center; color: #6b7280; padding: 2rem">
+            Savat bo'sh
+          </p>
+        </div>
+        <div class="cart-total">
+          <h4>Jami: <span id="cartTotal">0</span> so'm</h4>
+          <a href="products.html" class="btn btn-primary">
+            Mahsulotlarni ko'rish
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="global.js"></script>
+  </body>
+</html>
